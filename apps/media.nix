@@ -3,6 +3,8 @@
 {
   environment.systemPackages = with pkgs; with kdePackages; [
     # recording / editing
+    kamoso
+    kcolorchooser
     kdenlive
     # music
     audacity
@@ -30,7 +32,6 @@
     # pictures
     gimp
     inkscape
-    kcolorchooser
     krita
     # video
     (mpv.override {
