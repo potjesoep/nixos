@@ -16,10 +16,6 @@
       url = "github:Wyze3306/BedrockOnLinux";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    home-manager = {
-      url = "github:nix-community/home-manager";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     lanzaboote = {
       url = "github:nix-community/lanzaboote/v1.1.0";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -42,7 +38,7 @@
     };
   };
 
-  outputs = { self, home-manager, lanzaboote, nixpkgs, nixpkgs-patcher, nixpkgs-xr, spicetify-nix, ... }@inputs:
+  outputs = { self, lanzaboote, nixpkgs, nixpkgs-patcher, nixpkgs-xr, spicetify-nix, ... }@inputs:
   {
     nixosConfigurations = {
       nixos = nixpkgs-patcher.lib.nixosSystem {
@@ -70,7 +66,6 @@
           ./system/nix.nix
           ./system/virtualization.nix
           ./users/cuddles.nix
-          home-manager.nixosModules.default
           lanzaboote.nixosModules.lanzaboote
           nixpkgs-xr.nixosModules.nixpkgs-xr
           spicetify-nix.nixosModules.spicetify
@@ -101,7 +96,6 @@
           ./system/nix.nix
           ./system/virtualization.nix
           ./users/cuddles.nix
-          home-manager.nixosModules.default
           lanzaboote.nixosModules.lanzaboote
           spicetify-nix.nixosModules.spicetify
         ];
