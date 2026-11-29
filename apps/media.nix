@@ -30,6 +30,7 @@
     # pictures
     gimp
     inkscape
+    kcolorchooser
     krita
     # video
     (mpv.override {
