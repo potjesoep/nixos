@@ -5,15 +5,7 @@
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
     nixpkgs-patcher.url = "github:gepbird/nixpkgs-patcher";
     nixpkgs-patch-update-tuta-desktop = {
-      url = "https://github.com/NixOS/nixpkgs/pull/578432.diff";
-      flake = false;
-    };
-    nixpkgs-patch-update-lutris = {
-      url = "https://github.com/NixOS/nixpkgs/pull/593409.diff";
-      flake = false;
-    };
-    nixpkgs-patch-remove-dolphin-deps-lutris = {
-      url = "https://github.com/NixOS/nixpkgs/pull/592469.diff";
+      url = "https://github.com/NixOS/nixpkgs/pull/594095.diff";
       flake = false;
     };
     nixpkgs-xr = {

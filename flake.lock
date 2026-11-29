@@ -293,40 +293,16 @@
         "type": "github"
       }
     },
-    "nixpkgs-patch-remove-dolphin-deps-lutris": {
-      "flake": false,
-      "locked": {
-        "narHash": "sha256-vUdXMgTJJEsOjAJd3zLO+UkSHVPt72usJj2BHnjQtOc=",
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/592469.diff"
-      },
-      "original": {
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/592469.diff"
-      }
-    },
-    "nixpkgs-patch-update-lutris": {
-      "flake": false,
-      "locked": {
-        "narHash": "sha256-Rh63IaA5zeflfzhWd00+ZsjX1YEL+TrT79RagJBKpWY=",
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/593409.diff"
-      },
-      "original": {
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/593409.diff"
-      }
-    },
     "nixpkgs-patch-update-tuta-desktop": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-u6CC7KIS4IhnjBqEkgNPbexsHJQPnaGtFn7CCK1xFao=",
+        "narHash": "sha256-8onDw37+8mJy4E7/etipBJozr6XeTFBrkA0reJBp/xQ=",
         "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/578432.diff"
+        "url": "https://github.com/NixOS/nixpkgs/pull/594095.diff"
       },
       "original": {
         "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/578432.diff"
+        "url": "https://github.com/NixOS/nixpkgs/pull/594095.diff"
       }
     },
     "nixpkgs-patcher": {
@@ -472,8 +448,6 @@
         "home-manager": "home-manager",
         "lanzaboote": "lanzaboote",
         "nixpkgs": "nixpkgs",
-        "nixpkgs-patch-remove-dolphin-deps-lutris": "nixpkgs-patch-remove-dolphin-deps-lutris",
-        "nixpkgs-patch-update-lutris": "nixpkgs-patch-update-lutris",
         "nixpkgs-patch-update-tuta-desktop": "nixpkgs-patch-update-tuta-desktop",
         "nixpkgs-patcher": "nixpkgs-patcher",
         "nixpkgs-xr": "nixpkgs-xr",
