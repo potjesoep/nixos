@@ -273,18 +273,6 @@
         "type": "github"
       }
     },
-    "nixpkgs-patch-update-tuta-desktop": {
-      "flake": false,
-      "locked": {
-        "narHash": "sha256-8onDw37+8mJy4E7/etipBJozr6XeTFBrkA0reJBp/xQ=",
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/594095.diff"
-      },
-      "original": {
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/594095.diff"
-      }
-    },
     "nixpkgs-patcher": {
       "locked": {
         "lastModified": 1793529490,
@@ -333,11 +321,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796016355,
-        "narHash": "sha256-rpWLavciWGc0eOcfMCY007GDUgZuaOn8sVv3SAyCRpM=",
+        "lastModified": 1796017979,
+        "narHash": "sha256-s67mWsWhphIRdNIXfYmjOC4io/FS8v5gZa9HSj/PKHg=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "9ed36a748ee626175e9758268be9ba26431ba0e9",
+        "rev": "263b25abfc4a1519dd3eb8486c97eb1b2b9d7b42",
         "type": "github"
       },
       "original": {
@@ -427,7 +415,6 @@
         "bedrockonlinux": "bedrockonlinux",
         "lanzaboote": "lanzaboote",
         "nixpkgs": "nixpkgs",
-        "nixpkgs-patch-update-tuta-desktop": "nixpkgs-patch-update-tuta-desktop",
         "nixpkgs-patcher": "nixpkgs-patcher",
         "nixpkgs-xr": "nixpkgs-xr",
         "nur": "nur",
