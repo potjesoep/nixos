@@ -8,6 +8,14 @@
       url = "github:nix-community/nixpkgs-xr";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    nix-index-database = {
+      url = "github:Mic92/nix-index-database";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    home-manager = {
+      url = "github:nix-community/home-manager";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     bedrockonlinux = {
       url = "github:Wyze3306/BedrockOnLinux";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -34,7 +42,7 @@
     };
   };
 
-  outputs = { self, lanzaboote, nixpkgs, nixpkgs-patcher, nixpkgs-xr, spicetify-nix, ... }@inputs:
+  outputs = { self, home-manager, lanzaboote, nixpkgs, nixpkgs-patcher, nixpkgs-xr, nix-index-database, spicetify-nix, ... }@inputs:
   {
     nixosConfigurations = {
       nixos = nixpkgs-patcher.lib.nixosSystem {
@@ -65,6 +73,23 @@
           lanzaboote.nixosModules.lanzaboote
           nixpkgs-xr.nixosModules.nixpkgs-xr
           spicetify-nix.nixosModules.spicetify
+          home-manager.nixosModules.default {
+            home-manager = {
+              #useGlobalPkgs = true;
+              useUserPackages = true;
+              extraSpecialArgs = { inherit inputs; };
+              sharedModules = [
+                ./home-manager/modules/editor.nix
+                ./home-manager/modules/git.nix
+                ./home-manager/modules/shell.nix
+                ./home-manager/modules/termutils.nix
+                ./home-manager/modules/xdg.nix
+                nix-index-database.homeModules.nix-index
+                nixpkgs-xr.nixosModules.nixpkgs-xr
+              ];
+              users.cuddles = ./home-manager/home.nix;
+            };
+          }
         ];
         specialArgs = inputs // { inherit inputs; };
       };
