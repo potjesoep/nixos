@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796764788,
-        "narHash": "sha256-IykXiL4WrxVf77I1a5lh4u9T+nHmoVsqu5epavr2gSU=",
+        "lastModified": 1796915811,
+        "narHash": "sha256-X1210YeWpDxP9Db7AmDTFbC2iAdfQKdQJYaQ6M6v7CU=",
         "owner": "Wyze3306",
         "repo": "BedrockOnLinux",
-        "rev": "f889f3da8e3143aed1672021a46a86a4cbff104a",
+        "rev": "07da301c9024b95d70cb4f0f5e5a657d9b5a34e2",
         "type": "github"
       },
       "original": {
@@ -340,11 +340,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1796810033,
-        "narHash": "sha256-BfmLUts2cw3LwRJy9aIz3KXLioblDle+UkV9ZT7SsEM=",
+        "lastModified": 1796908293,
+        "narHash": "sha256-egr1x99tK4/3RfIPjxKgLVmmHy4XDOxMpUTN2g9M18g=",
         "owner": "nix-community",
         "repo": "nixpkgs-xr",
-        "rev": "ca988f0537c1a04e4d02673ede5b50a2922c83ea",
+        "rev": "1d5e6ad63b60643144a7276d25cc488f73a4434a",
         "type": "github"
       },
       "original": {
@@ -361,11 +361,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796868263,
-        "narHash": "sha256-8v5ePR1elOuxfpbCATEXfiFOSSdaeOv4xzR02Ja7oGk=",
+        "lastModified": 1796937259,
+        "narHash": "sha256-sta6Booj0XPOsuiZkzTMmOWTt0hfcKQQ3ugTmcSgYSA=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "4ce5daf72085bc504c89fab4e52ee60f37d6bf4d",
+        "rev": "941c1f4d5b745048ef0ed3db903996b3b1d1cd44",
         "type": "github"
       },
       "original": {
@@ -493,11 +493,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796691632,
-        "narHash": "sha256-1l3LfzJZQBCrjerfJfNd8uPyQQ0JGQQ+8+xDyZDXuGg=",
+        "lastModified": 1796937927,
+        "narHash": "sha256-jGL7P5P00ngpw0JN2vKDvigiT+tYjIzSDIKb/FnE0Lk=",
         "ref": "refs/heads/main",
-        "rev": "be93339a5d88f126806b4bbcec5395527462c3fd",
-        "revCount": 9307,
+        "rev": "81367f88cf6f2c5efb3de029894cac7770554c22",
+        "revCount": 9321,
         "type": "git",
         "url": "https://git.sable.moe/SableClient/sable-next"
       },
