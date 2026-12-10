@@ -9,8 +9,10 @@
     spice-gtk
     swtpm
     usbredir
-    virtio-win
   ];
+
+  # add virtio-win iso to default pool
+  systemd.tmpfiles.settings.virtio-win."/var/lib/libvirt/images/virtio-win.iso"."L+".argument = "${pkgs.virtio-win.src}";
 
   security.wrappers.spice-client-glib-usb-acl-helper = {
     owner = "root";
