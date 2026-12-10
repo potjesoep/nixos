@@ -9,6 +9,7 @@
     spice-gtk
     swtpm
     usbredir
+    virtio-win
   ];
 
   security.wrappers.spice-client-glib-usb-acl-helper = {
