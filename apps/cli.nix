@@ -26,7 +26,7 @@
     xclip
     # wine
     mono
-    wineWow64Packages.stable
+    wineWow64Packages.staging
     winetricks
     # hardware accel
     libva-utils
