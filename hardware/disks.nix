@@ -22,11 +22,11 @@
     fsType = "ntfs-3g";
     options = [ "users" "rw" "uid=cuddles" "nofail" ];
   };
-  #fileSystems."/mnt/lite" = {
-  #  device = "/dev/disk/by-label/tree_lite";
-  #  fsType = "f2fs";
-  #  options = [ "nofail" ];
-  #};
+  fileSystems."/mnt/lite" = {
+    device = "/dev/disk/by-label/tree_lite";
+    fsType = "ntfs-3g";
+    options = [ "nofail" ];
+  };
 
   swapDevices = [
     { device = "/dev/disk/by-label/tree_swap"; }
