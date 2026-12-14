@@ -15,6 +15,7 @@
     smartmontools
     solaar
     vial
+    (callPackage ../pkgs/annepro2-tools {})
     # overclocking
     corectrl
     cpu-x
