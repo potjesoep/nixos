@@ -3,7 +3,7 @@
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
-    nixpkgs-patcher.url = "github:gepbird/nixpkgs-patcher";
+    #nixpkgs-patcher.url = "github:gepbird/nixpkgs-patcher";
     nixpkgs-xr = {
       url = "github:nix-community/nixpkgs-xr";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -42,10 +42,10 @@
     };
   };
 
-  outputs = { self, home-manager, lanzaboote, nixpkgs, nixpkgs-patcher, nixpkgs-xr, nix-index-database, spicetify-nix, ... }@inputs:
+  outputs = { self, home-manager, lanzaboote, nixpkgs, /*nixpkgs-patcher,*/ nixpkgs-xr, nix-index-database, spicetify-nix, ... }@inputs:
   {
     nixosConfigurations = {
-      nixos = nixpkgs-patcher.lib.nixosSystem {
+      nixos = nixpkgs/*-patcher*/.lib.nixosSystem {
         system = "x86_64-linux";
         modules = [
           ./apps/cli.nix
@@ -93,7 +93,7 @@
         ];
         specialArgs = inputs // { inherit inputs; };
       };
-      nixos-laptop = nixpkgs-patcher.lib.nixosSystem {
+      nixos-laptop = nixpkgs/*-patcher*/.lib.nixosSystem {
         system = "x86_64-linux";
         modules = [
           ./apps/cli.nix

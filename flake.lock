@@ -313,21 +313,6 @@
         "type": "github"
       }
     },
-    "nixpkgs-patcher": {
-      "locked": {
-        "lastModified": 1793529490,
-        "narHash": "sha256-AfocpOlYMgrEgE9j0OumoQGe1Uwke4k7vtzfffUl+tE=",
-        "owner": "gepbird",
-        "repo": "nixpkgs-patcher",
-        "rev": "e5f4b45fb4f0fc81dae025c173648cccbefca569",
-        "type": "github"
-      },
-      "original": {
-        "owner": "gepbird",
-        "repo": "nixpkgs-patcher",
-        "type": "github"
-      }
-    },
     "nixpkgs-xr": {
       "inputs": {
         "flake-compat": "flake-compat_2",
@@ -457,7 +442,6 @@
         "lanzaboote": "lanzaboote",
         "nix-index-database": "nix-index-database",
         "nixpkgs": "nixpkgs",
-        "nixpkgs-patcher": "nixpkgs-patcher",
         "nixpkgs-xr": "nixpkgs-xr",
         "nur": "nur",
         "occt-nix": "occt-nix",
