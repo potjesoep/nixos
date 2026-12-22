@@ -10,10 +10,11 @@
     git-lfs
     grc
     guile
+    intellij-idea
+    python3
     (pkgs.zulu25.override {
       enableJavaFX = true;
     })
-    python3
   ];
 
   # reverse engineering is sorta like programming

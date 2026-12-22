@@ -39,8 +39,6 @@
     kgpg
     libreoffice-qt
     okteta
-    # programming
-    jetbrains.idea
   ];
 
   # Add nitrokey udev rules and GPG support
