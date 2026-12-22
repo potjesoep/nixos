@@ -6,6 +6,8 @@
     kamoso
     kcolorchooser
     kdenlive
+    shotcut
+    opencut-qt
     # music
     audacity
     easyeffects
