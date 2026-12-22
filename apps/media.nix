@@ -7,7 +7,7 @@
     kcolorchooser
     kdenlive
     shotcut
-    opencut-qt
+    openshot-qt
     # music
     audacity
     easyeffects
