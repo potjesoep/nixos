@@ -31,7 +31,7 @@
       withTTS = true;
       withMiddleClickScroll = true;
     })
-    #inputs.sable-next.packages.${pkgs.stdenv.system}.sable-desktop
+    inputs.sable-next.packages.${pkgs.stdenv.system}.sable-desktop
     element-desktop
     fluffychat
     signal-desktop
