@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797957834,
-        "narHash": "sha256-7g5N/5KOr8dbTq9V8yJ2byix9ntUQJMKPEq1YZC/ryM=",
+        "lastModified": 1798139316,
+        "narHash": "sha256-uL+HR3xcf+i0nYOveNq0nJtJLhSy95w82ZrVYe2uQzM=",
         "owner": "Wyze3306",
         "repo": "BedrockOnLinux",
-        "rev": "07f5c3c2d6e12cdb6a648d671894be0d3a3f6cbb",
+        "rev": "154c4f775ca5fcbae741d21d8629ce44cef09c44",
         "type": "github"
       },
       "original": {
@@ -125,11 +125,11 @@
         "nixpkgs-lib": "nixpkgs-lib_2"
       },
       "locked": {
-        "lastModified": 1793576659,
-        "narHash": "sha256-V1h85lUaJBQoHFrB2vpXZOE0Ju1MYSnIpsehoVZYlDo=",
+        "lastModified": 1796169493,
+        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
         "owner": "hercules-ci",
         "repo": "flake-parts",
-        "rev": "ea2630b7470978622c7689a1ff75d2b389175399",
+        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
         "type": "github"
       },
       "original": {
@@ -210,11 +210,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797947730,
-        "narHash": "sha256-k43TF/UcOVGea9bDjoanhevvhwjc2xe+JACCdN8cMys=",
+        "lastModified": 1798081427,
+        "narHash": "sha256-jG8yArUAT/y+3AZhlIkb5jQvKiLwk5zS7Osvq5U5FvY=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "2bceff1495c3d01fd16f646361c7916b4c1a577c",
+        "rev": "46141248e1f027240150fe3c140c25ec66523efa",
         "type": "github"
       },
       "original": {
@@ -300,11 +300,11 @@
     },
     "nixpkgs-lib_2": {
       "locked": {
-        "lastModified": 1793504054,
-        "narHash": "sha256-ThkfL3D/FhCiZFc9+3BtxwuMmpuK+/bGtXCSo1+yVew=",
+        "lastModified": 1795928076,
+        "narHash": "sha256-2/n+aJ69nHqhMh3//zNOzohEu5bI29vtIhtXQ6Cns3M=",
         "owner": "nix-community",
         "repo": "nixpkgs.lib",
-        "rev": "7851ba61fd862b277cb6a9cef37394bc18bb94e4",
+        "rev": "052e13f3a0d2defdd6ac5024c21fc127d1da09ee",
         "type": "github"
       },
       "original": {
@@ -325,11 +325,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1798001726,
-        "narHash": "sha256-IZ622GZTq/eBg5endoHlM107dMMAS8O6g00sk0UhUlE=",
+        "lastModified": 1798091808,
+        "narHash": "sha256-rc8c9IDJDhBU2DN7DSl9pq0RkcZHMPGmhyIzmRRFuo4=",
         "owner": "nix-community",
         "repo": "nixpkgs-xr",
-        "rev": "8dc96fef1e1cf5845f38c4e309fcf38b5a6ac81b",
+        "rev": "8884a5ed54eb36e490a3c73352d387b63c1e63f5",
         "type": "github"
       },
       "original": {
@@ -346,11 +346,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798024420,
-        "narHash": "sha256-+2Xau4JW7MLRa16+dPxjJqMSNj1v9TWizf8qB4h1kLs=",
+        "lastModified": 1798165425,
+        "narHash": "sha256-bozwRgCA/Niv82lbGjWAJ1xwfdoi4o+cPQZr3/HwkVY=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "6b9c53042e2e03da11781d92d13c81efdd23496c",
+        "rev": "bba1e8191b5dc9d74f2cdf2502b3590fd7ce3a54",
         "type": "github"
       },
       "original": {
@@ -399,11 +399,11 @@
         "std": "std"
       },
       "locked": {
-        "lastModified": 1797761110,
-        "narHash": "sha256-OmqJrf9PG+z+L7IIYXrJ3HbDQuzSx4q23S7qn1DZQto=",
+        "lastModified": 1798165851,
+        "narHash": "sha256-insSD8eTstjM4sKGXam70qM/TsE3jFGbKm1EirI49VI=",
         "owner": "Daaboulex",
         "repo": "OCCT-nix",
-        "rev": "aeeecc89f2b7be8eec684ac6508cb7c9d2744e44",
+        "rev": "a3746ed26437e508e7b1cdcea34f589b53bcec0e",
         "type": "github"
       },
       "original": {
@@ -477,11 +477,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798016102,
-        "narHash": "sha256-ApEd4Rq45jtn+EaQR4PKYdUV9U5PkYss42P7fRCUy/8=",
+        "lastModified": 1798107062,
+        "narHash": "sha256-4enzMppSCSCgKbEouCnW+7fIy+v7Hu4nqg4eOi6BByU=",
         "ref": "refs/heads/main",
-        "rev": "5251969b32ac8aea07a50081cb5e4b297da16957",
-        "revCount": 9746,
+        "rev": "a549016f51a816f9cf46daae788161a489d4ba43",
+        "revCount": 9753,
         "type": "git",
         "url": "https://git.sable.moe/SableClient/sable-next"
       },
@@ -524,11 +524,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796491376,
-        "narHash": "sha256-Ll+nOIvXDMLC7FHEhbpiACUfn4atGcQBly/UA0tkxGs=",
+        "lastModified": 1798153845,
+        "narHash": "sha256-LsVhK+GDPdLe5lO1RHqtWh24FjTNQ++ortnJ8KMQomA=",
         "owner": "Daaboulex",
         "repo": "nix-packaging-standard",
-        "rev": "78c0c7488151330396378998b0ccb73a90bff9eb",
+        "rev": "7e79b12a8257cb40ab10a48efc3849911ab7718b",
         "type": "github"
       },
       "original": {
