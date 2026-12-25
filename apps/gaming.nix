@@ -27,6 +27,7 @@
       withTetrioPlus = true;
     })
     apotris
+    deadlock-mod-manager
     goverlay
     heroic
     itch
