@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798139316,
-        "narHash": "sha256-uL+HR3xcf+i0nYOveNq0nJtJLhSy95w82ZrVYe2uQzM=",
+        "lastModified": 1798132804,
+        "narHash": "sha256-/3et5Ol7JisQVt9JDJKC0y+kgYdBe6uRGtrlcgPiv00=",
         "owner": "Wyze3306",
         "repo": "BedrockOnLinux",
-        "rev": "154c4f775ca5fcbae741d21d8629ce44cef09c44",
+        "rev": "b72c8a97d8718491859671439d26fb87be73120e",
         "type": "github"
       },
       "original": {
@@ -346,11 +346,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798162289,
-        "narHash": "sha256-g90OdrMK87MA3OD7gPuo+Z4/Reoh1Okr9JkXA788p8k=",
+        "lastModified": 1798131734,
+        "narHash": "sha256-Ussh9Ja6i4b4qV3G2cf13nEbiaGTDlku+nxn8VmIq8g=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "43e6b5315090e58e006641c91e714c7690947d24",
+        "rev": "aa76c5b9c4af397acb28ddcb9b447a9271f78ded",
         "type": "github"
       },
       "original": {
