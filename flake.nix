@@ -41,7 +41,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     pengvin-nix = {
-      url = "github:track-prepped-68-Corolla/pengvin-nix";
+      url = "github:potjesoep/pengvin-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
