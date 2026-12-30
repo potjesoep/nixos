@@ -27,7 +27,8 @@
       withTetrioPlus = true;
     })
     apotris
-    deadlock-mod-manager
+    # TODO: uses insecure pnpm for now
+    #deadlock-mod-manager
     goverlay
     heroic
     itch
