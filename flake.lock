@@ -442,15 +442,15 @@
         "pengvin": "pengvin"
       },
       "locked": {
-        "lastModified": 1797820300,
-        "narHash": "sha256-3wEj5NcD2YS8/xk1YVPMpFZOHADIXuQWL6HJ5Pjl5oA=",
-        "owner": "track-prepped-68-Corolla",
+        "lastModified": 1798645510,
+        "narHash": "sha256-MMZwqHPdULLauN8YvQxacQOfn4j6sThv2ySoM2BngOQ=",
+        "owner": "potjesoep",
         "repo": "pengvin-nix",
-        "rev": "07113a0f758734254af7d4d31c4fcd2bb58a712f",
+        "rev": "4ebdd0888239eb77b6cefa128277b025d2242dc7",
         "type": "github"
       },
       "original": {
-        "owner": "track-prepped-68-Corolla",
+        "owner": "potjesoep",
         "repo": "pengvin-nix",
         "type": "github"
       }
