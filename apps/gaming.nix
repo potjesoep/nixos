@@ -41,6 +41,9 @@
     xrizer
   ];
 
+  # enable pengvin (gta vi recomp)
+  programs.pengvin.enable = true;
+
   # enable wayland and anti lag for proton globally
   environment.variables = {
     "ENABLE_LAYER_MESA_ANTI_LAG" = "1";

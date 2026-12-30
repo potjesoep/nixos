@@ -412,6 +412,49 @@
         "type": "github"
       }
     },
+    "pengvin": {
+      "inputs": {
+        "nixpkgs": [
+          "pengvin-nix",
+          "nixpkgs"
+        ],
+        "rust-overlay": "rust-overlay_2"
+      },
+      "locked": {
+        "lastModified": 1797653824,
+        "narHash": "sha256-+ActWcf2rV1nOIIDdbHGiRLF94sw0rfBeuM0vv3Jc4s=",
+        "ref": "refs/heads/main",
+        "rev": "bd66bedcb0c35edd55cee7e90a3a0a9e207dce47",
+        "revCount": 25,
+        "type": "git",
+        "url": "https://iris.radicle.network/z2K8fticzSEZb5PF9YDFk2GHY3V3b.git"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://iris.radicle.network/z2K8fticzSEZb5PF9YDFk2GHY3V3b.git"
+      }
+    },
+    "pengvin-nix": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "pengvin": "pengvin"
+      },
+      "locked": {
+        "lastModified": 1797820300,
+        "narHash": "sha256-3wEj5NcD2YS8/xk1YVPMpFZOHADIXuQWL6HJ5Pjl5oA=",
+        "owner": "track-prepped-68-Corolla",
+        "repo": "pengvin-nix",
+        "rev": "07113a0f758734254af7d4d31c4fcd2bb58a712f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "track-prepped-68-Corolla",
+        "repo": "pengvin-nix",
+        "type": "github"
+      }
+    },
     "pre-commit": {
       "inputs": {
         "flake-compat": "flake-compat",
@@ -445,6 +488,7 @@
         "nixpkgs-xr": "nixpkgs-xr",
         "nur": "nur",
         "occt-nix": "occt-nix",
+        "pengvin-nix": "pengvin-nix",
         "sable-next": "sable-next",
         "spicetify-nix": "spicetify-nix"
       }
@@ -462,6 +506,28 @@
         "owner": "oxalica",
         "repo": "rust-overlay",
         "rev": "8534567325bd8a8d2928e6afd81e0a87d19efd3c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "type": "github"
+      }
+    },
+    "rust-overlay_2": {
+      "inputs": {
+        "nixpkgs": [
+          "pengvin-nix",
+          "pengvin",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797093872,
+        "narHash": "sha256-qGbmxE1eJOYSeCiJwKjpc6Szh4Fn/G4E13Gd55hGqew=",
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "rev": "4e81a34ecf6f8bb19dd28a404b2682af0ae7f6f3",
         "type": "github"
       },
       "original": {

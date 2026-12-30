@@ -40,9 +40,13 @@
       url = "github:Gerg-L/spicetify-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    pengvin-nix = {
+      url = "github:track-prepped-68-Corolla/pengvin-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
-  outputs = { self, home-manager, lanzaboote, nixpkgs, /*nixpkgs-patcher,*/ nixpkgs-xr, nix-index-database, spicetify-nix, ... }@inputs:
+  outputs = { self, home-manager, lanzaboote, nixpkgs, /*nixpkgs-patcher,*/ nixpkgs-xr, nix-index-database, spicetify-nix, pengvin-nix, ... }@inputs:
   {
     nixosConfigurations = {
       nixos = nixpkgs/*-patcher*/.lib.nixosSystem {
@@ -73,6 +77,7 @@
           lanzaboote.nixosModules.lanzaboote
           nixpkgs-xr.nixosModules.nixpkgs-xr
           spicetify-nix.nixosModules.spicetify
+          pengvin-nix.nixosModules.default
           home-manager.nixosModules.default {
             home-manager = {
               #useGlobalPkgs = true;
