@@ -50,10 +50,10 @@
     };
   };
 
-  outputs = { self, home-manager, lanzaboote, nixpkgs, /*nixpkgs-patcher,*/ nixpkgs-xr, nix-index-database, spicetify-nix, pengvin-nix, ... }@inputs:
+  outputs = { self, home-manager, lanzaboote, nixpkgs, nixpkgs-patcher, nixpkgs-xr, nix-index-database, spicetify-nix, pengvin-nix, ... }@inputs:
   {
     nixosConfigurations = {
-      nixos = nixpkgs/*-patcher*/.lib.nixosSystem {
+      nixos = nixpkgs-patcher.lib.nixosSystem {
         system = "x86_64-linux";
         modules = [
           ./apps/cli.nix
@@ -102,7 +102,7 @@
         ];
         specialArgs = inputs // { inherit inputs; };
       };
-      nixos-laptop = nixpkgs/*-patcher*/.lib.nixosSystem {
+      nixos-laptop = nixpkgs-patcher.lib.nixosSystem {
         system = "x86_64-linux";
         modules = [
           ./apps/cli.nix
