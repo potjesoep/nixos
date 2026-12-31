@@ -8,6 +8,10 @@
       url = "https://github.com/NixOS/nixpkgs/pull/609617.diff";
       flake = false;
     };
+    nixpkgs-patch-fix-nitrokey-app-build = {
+      url = "https://github.com/NixOS/nixpkgs/pull/604466.diff";
+      flake = false;
+    };
     nixpkgs-xr = {
       url = "github:nix-community/nixpkgs-xr";
       inputs.nixpkgs.follows = "nixpkgs";
