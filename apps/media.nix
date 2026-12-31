@@ -16,7 +16,8 @@
     mpris-scrobbler
     picard
     playerctl
-    puddletag
+    # TODO: doesn't build right now
+    #puddletag
     rescrobbled
     rsgain
     # TODO: re-enable when fixed
