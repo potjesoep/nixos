@@ -5,7 +5,7 @@
     amdgpu = {
       initrd.enable = true;
       opencl.enable = true;
-      overdrive.enable = true;
+      #overdrive.enable = true;
     };
     graphics = {
       enable = true;
@@ -45,7 +45,7 @@
   ];
 
   # gpu overclock/undervolt/fan curve tool
-  services.lact.enable = true;
+  #services.lact.enable = true;
 
   # Set libva driver name for hardware accelerataed video encoding/decoding
   environment.variables = {
