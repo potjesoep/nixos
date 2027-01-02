@@ -340,18 +340,6 @@
         "url": "https://github.com/NixOS/nixpkgs/pull/609617.diff"
       }
     },
-    "nixpkgs-patch-fix-nitrokey-app-build": {
-      "flake": false,
-      "locked": {
-        "narHash": "sha256-SHnce8KD4RP1fy9PWGtq9+CXXpoEA1b5h2gVHu4tHDs=",
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/604466.diff"
-      },
-      "original": {
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/604466.diff"
-      }
-    },
     "nixpkgs-patcher": {
       "locked": {
         "lastModified": 1793529490,
@@ -540,7 +528,6 @@
         "nix-index-database": "nix-index-database",
         "nixpkgs": "nixpkgs",
         "nixpkgs-patch-fix-basalt-monado-build": "nixpkgs-patch-fix-basalt-monado-build",
-        "nixpkgs-patch-fix-nitrokey-app-build": "nixpkgs-patch-fix-nitrokey-app-build",
         "nixpkgs-patcher": "nixpkgs-patcher",
         "nixpkgs-xr": "nixpkgs-xr",
         "nur": "nur",

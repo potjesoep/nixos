@@ -8,7 +8,8 @@
     monero-gui
     # device utils
     arduino-ide
-    nitrokey-app2
+    # TODO: build broken rn
+    #nitrokey-app2
     qmapshack
     qmk
     rockbox-utility
