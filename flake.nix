@@ -12,6 +12,10 @@
     #  url = "https://github.com/NixOS/nixpkgs/pull/604466.diff";
     #  flake = false;
     #};
+    nixpkgs-patch-fix-libmediainfo-build = {
+      url = "https://github.com/NixOS/nixpkgs/pull/609797.diff";
+      flake = false;
+    };
     nixpkgs-xr = {
       url = "github:nix-community/nixpkgs-xr";
       inputs.nixpkgs.follows = "nixpkgs";
